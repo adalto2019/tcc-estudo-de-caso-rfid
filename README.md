@@ -8,6 +8,9 @@ A íntegra do trabalho pode ser conferido na publicação da REVISTA PERSPECTIVA
 por meio do link: 
 [Acessar artigo](http://www.periodicos.unigrande.edu.br:83/ojs/index.php/rptic_revista_per_tec_inf_com/article/view/78)
 
+*Acessando pelo aplicativo GitHub? Copie e cole o link abaixo diretamente na barra de endereços do Google Chrome:*
+*http://www.periodicos.unigrande.edu.br:83/ojs/index.php/rptic_revista_per_tec_inf_com/article/view/78*
+
 ### ESTUDO DE CASO: APLICAÇÃO DA TECNOLOGIA RFID NA GESTÃO DE ESTOQUE EM EMPRESA DO SEGMENTO DE VESTUÁRIO
 
 ## Resumo
