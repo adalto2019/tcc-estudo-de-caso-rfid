@@ -5,7 +5,8 @@ Fortaleza, como requisito parcial à obtenção
 do grau de Tecnólogo em Sistemas Para Internet, no ano de 2020.
 
 A íntegra do trabalho pode ser conferido na publicação da REVISTA PERSPECTIVA EM TECNOLOGIA, INFORMAÇÃO E COMUNICAÇÃO (2021).
-por meio do link: http://www.periodicos.unigrande.edu.br:83/ojs/index.php/rptic_revista_per_tec_inf_com/article/view/78
+por meio do link: 
+[Acessar artigo](http://www.periodicos.unigrande.edu.br:83/ojs/index.php/rptic_revista_per_tec_inf_com/article/view/78)
 
 ### ESTUDO DE CASO: APLICAÇÃO DA TECNOLOGIA RFID NA GESTÃO DE ESTOQUE EM EMPRESA DO SEGMENTO DE VESTUÁRIO
 
